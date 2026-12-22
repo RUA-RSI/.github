@@ -29,8 +29,9 @@ from a Meta Harness. On a Franka arm it succeeds in 10 of 10 trials.
 | [RUA-RSI.github.io](https://github.com/RUA-RSI/RUA-RSI.github.io) | The project page, with videos of the agents' worlds and the real robots |
 
 ```bash
+sudo apt install bubblewrap                             # the agents' sandbox
 git clone https://github.com/RUA-RSI/RUA-RSI.git
 bash RUA-RSI/scripts/setup_env.sh /path/to/workdir      # a venv with LIBERO and this package
 source /path/to/workdir/rua_rsi_env.sh
-rua-rsi run --suite libero_object --task 0 --mode rsi --backend claude --timeout-min 40 --real-min 30
+rua-rsi run --suite libero_object --task 0 --mode rsi --backend claude   # one scene, with Claude Code
 ```
