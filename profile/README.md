@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  Yunbei Zhang<sup>1</sup> &nbsp; Yijiang Li<sup>2</sup> &nbsp; Janet Wang<sup>1</sup> &nbsp; Yue Yang<sup>3</sup> &nbsp; Peilin Meng<sup>4</sup> &nbsp; Yunhao Luo<sup>4</sup> &nbsp; Jihun Hamm<sup>1</sup> &nbsp; Nuno Vasconcelos<sup>2</sup><br>
-  <sup>1</sup>Tulane &nbsp; <sup>2</sup>UCSD &nbsp; <sup>3</sup>UNC &nbsp; <sup>4</sup>UMich
+  Yunbei Zhang<sup>1</sup> &nbsp; Janet Wang<sup>1</sup> &nbsp; Yue Yang<sup>2</sup> &nbsp; Peilin Meng<sup>3</sup> &nbsp; Yunhao Luo<sup>3</sup> &nbsp; Jihun Hamm<sup>1</sup> &nbsp; Nuno Vasconcelos<sup>4</sup> &nbsp; Yijiang Li<sup>4</sup><br>
+  <sup>1</sup>Tulane &nbsp; <sup>2</sup>UNC &nbsp; <sup>3</sup>UMich &nbsp; <sup>4</sup>UCSD
 </p>
 
 A robot-use agent (RUA) is a coding agent that looks through a robot's cameras and writes the code that moves it. RUA-RSI
